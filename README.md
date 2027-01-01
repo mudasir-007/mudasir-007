@@ -17,7 +17,7 @@
   <a href="mailto:mudasirwani4567@gmail.com">
     <img src="https://img.shields.io/badge/Email-mudasirwani4567%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://YOUR_PORTFOLIO_URL">
+  <a href="https://mudasirs-portfolio-gold.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
@@ -116,6 +116,7 @@
 
 <!-- TODO: Update with your actual handles and remove any you don't use -->
 - **GitHub:** `https://github.com/mudasir-007`
+- **Portfolio:** `https://mudasirs-portfolio-gold.vercel.app/` ([Source Repo](https://github.com/mudasir-007/mudasir-s-portfolio))
 - **LinkedIn:** `https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE`
 - **LeetCode / Codeforces:** `https://leetcode.com/u/YOUR_LEETCODE_USERNAME` | `https://codeforces.com/profile/YOUR_CODEFORCES_HANDLE`
 - **X / Twitter:** `https://x.com/YOUR_X_HANDLE`
