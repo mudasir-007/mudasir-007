@@ -4,7 +4,7 @@
 
 **Computer Science & Engineering Undergraduate @ NIT Srinagar**
 
-*Backend Systems • Distributed Architecture • Generative & Agentic AI*
+*Agentic & Generative AI • Backend Systems • Distributed Architecture*
 
 <!-- Replace placeholders below with your actual profile links -->
 <p>
@@ -49,20 +49,24 @@
 ## About Me
 
 - **Education:** B.Tech in Computer Science and Engineering, **National Institute of Technology (NIT) Srinagar** *(TODO: add batch / expected graduation year)*
-- **Core Focus:** Building reliable backend services, distributed systems, and production-oriented AI applications
+- **Current Focus:** Architecting stateful **multi-agent systems**, autonomous **agentic frameworks**, and observable **LLM orchestration** with **LangGraph**, **LangChain**, and **LangSmith**
+- **AI & Agentic Engineering:** Building production-grade **RAG pipelines**, tool-calling workflows, and evidence-grounded **AI agents**
+- **Backend & Distributed Systems:** Designing scalable **Python / FastAPI** services, **PostgreSQL** & **Redis** data layers, and fault-tolerant **distributed architectures**
 - **Problem Solving:** Strong foundation in **C++** and **Data Structures & Algorithms**
-- **AI Engineering:** Designing **RAG pipelines**, **LLM workflows**, and **multi-agent systems** with **LangChain**, **LangGraph**, and **LangSmith**
-- **Current Focus:** Architecting stateful **multi-agent systems**, production-grade **RAG pipelines**, and observable **LLM orchestration** using modern **AI and agentic frameworks** (**LangChain**, **LangGraph**, and **LangSmith**)
 
 ---
 
 ## Technical Skills & Interests
 
-### Languages & Core CS
+### Agentic AI, Generative AI & LLMs
 <p>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-1F2937?style=for-the-badge" alt="Data Structures & Algorithms" />
+  <img src="https://img.shields.io/badge/Agentic_AI_%26_Multi--Agent_Systems-6D28D9?style=for-the-badge" alt="Agentic AI and Multi-Agent Systems" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge" alt="LangSmith" />
+  <img src="https://img.shields.io/badge/RAG_Pipelines-0D9488?style=for-the-badge" alt="RAG Pipelines" />
+  <img src="https://img.shields.io/badge/Generative_AI_%26_LLMs-4F46E5?style=for-the-badge" alt="Generative AI and LLMs" />
+  <img src="https://img.shields.io/badge/AI_%26_Machine_Learning-111827?style=for-the-badge" alt="AI and Machine Learning" />
 </p>
 
 ### Backend, Databases & Distributed Systems
@@ -74,15 +78,11 @@
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
 </p>
 
-### Artificial Intelligence, LLMs & Agentic Systems
+### Languages & Core CS
 <p>
-  <img src="https://img.shields.io/badge/AI_%26_Machine_Learning-111827?style=for-the-badge" alt="AI and Machine Learning" />
-  <img src="https://img.shields.io/badge/Generative_AI_%26_LLMs-4F46E5?style=for-the-badge" alt="Generative AI and LLMs" />
-  <img src="https://img.shields.io/badge/RAG_Pipelines-0D9488?style=for-the-badge" alt="RAG Pipelines" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge" alt="LangSmith" />
-  <img src="https://img.shields.io/badge/Agentic_AI_%26_Multi--Agent_Systems-6D28D9?style=for-the-badge" alt="Agentic AI and Multi-Agent Systems" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-1F2937?style=for-the-badge" alt="Data Structures & Algorithms" />
 </p>
 
 ---
