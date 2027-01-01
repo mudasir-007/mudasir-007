@@ -52,7 +52,7 @@
 - **Core Focus:** Building reliable backend services, distributed systems, and production-oriented AI applications
 - **Problem Solving:** Strong foundation in **C++** and **Data Structures & Algorithms**
 - **AI Engineering:** Designing **RAG pipelines**, **LLM workflows**, and **multi-agent systems** with **LangChain**, **LangGraph**, and **LangSmith**
-- **Currently Exploring:** *[TODO: add what you are currently building, researching, or learning]*
+- **Current Focus:** Architecting stateful **multi-agent systems**, production-grade **RAG pipelines**, and observable **LLM orchestration** using modern **AI and agentic frameworks** (**LangChain**, **LangGraph**, and **LangSmith**)
 
 ---
 
