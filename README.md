@@ -14,8 +14,8 @@
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:mudasirwani4567@gmail.com">
+    <img src="https://img.shields.io/badge/Email-mudasirwani4567%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://YOUR_PORTFOLIO_URL">
     <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
@@ -89,13 +89,14 @@
 
 ## Featured Projects
 
-<!-- TODO: Replace the placeholders below with your actual projects and repository links -->
-
 | Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :--- |
-| **[Project 1 Name]** | *[TODO: Concise summary of the problem solved, architecture, and key features]* | `Python` `FastAPI` `PostgreSQL` `Redis` | [GitHub Repo](https://github.com/mudasir-007/PROJECT_1_REPO) |
-| **[Project 2 Name]** | *[TODO: Concise summary of your RAG / LLM / Multi-Agent project]* | `LangGraph` `LangChain` `LangSmith` `RAG` | [GitHub Repo](https://github.com/mudasir-007/PROJECT_2_REPO) |
-| **[Project 3 Name]** | *[TODO: Concise summary of your Distributed Systems / C++ project]* | `C++` `Distributed Systems` | [GitHub Repo](https://github.com/mudasir-007/PROJECT_3_REPO) |
+| **RazorRisk** | Agentic AI payment fraud detection platform combining XGBoost, GraphSAGE, learned score fusion, PostgreSQL, FastAPI, HITL workflows, and evidence-grounded LLM investigations. | `Python` `FastAPI` `PostgreSQL` `Agentic AI` | [GitHub Repo](https://github.com/mudasir-007/RazorRisk-Agentic-AI-Payment-Fraud-Risk-Investigation-Platform-) |
+| **Warroom** | Multi-agent AI system that investigates production outages: 13 LangGraph agents analyze logs, metrics, traces, and deploys to find root causes and draft postmortems. | `TypeScript` `LangGraph` `Multi-Agent AI` | [GitHub Repo](https://github.com/mudasir-007/Warroom) |
+| **Distributed Rate Limiter** | High-performance distributed rate limiter in C++17 using Redis, Lua, token buckets, sharding, concurrency control, and leader election. | `C++17` `Redis` `Lua` `Distributed Systems` | [GitHub Repo](https://github.com/mudasir-007/Distributed-rate-limiter-) |
+| **GuardFlow** | Production-ready FastAPI + LangGraph LLM service with prompt-injection defense, PII masking, TTL caching, LangSmith observability, and structured JSON logging. | `Python` `FastAPI` `LangGraph` `LangSmith` | [GitHub Repo](https://github.com/mudasir-007/GuardFlow) |
+| **Hyperserve-bench** | Benchmark suite comparing Node.js and C++ server implementations pushed to 1M+ requests/sec, with a custom load tester. | `C++` `Node.js` `Systems` | [GitHub Repo](https://github.com/mudasir-007/Hyperserve-bench) |
+| **Memory Archaeologist** | AI-powered personal knowledge system ingesting journals, notes, and documents to query and trace past thoughts via a multi-agent RAG pipeline. | `Python` `LangChain` `Multi-Agent RAG` | [GitHub Repo](https://github.com/mudasir-007/Memory_Archaeologist) |
 
 ---
 
@@ -118,7 +119,7 @@
 - **LinkedIn:** `https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE`
 - **LeetCode / Codeforces:** `https://leetcode.com/u/YOUR_LEETCODE_USERNAME` | `https://codeforces.com/profile/YOUR_CODEFORCES_HANDLE`
 - **X / Twitter:** `https://x.com/YOUR_X_HANDLE`
-- **Email:** `YOUR_EMAIL@example.com`
+- **Email:** `mudasirwani4567@gmail.com`
 
 <!--
 Optional: Once you fill in your details above,
